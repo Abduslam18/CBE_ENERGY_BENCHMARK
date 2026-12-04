@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CBE Energy Benchmark</string>
+    <string name="study_subtitle">Empirical Compression &amp; Encryption Study (Galaxy A56 / API 35)</string>
+    <string name="notification_channel_name">Benchmark Execution</string>
+    <string name="notification_channel_desc">Keeps long-running CBE benchmark sweeps active with CPU WakeLock</string>
+</resources>
